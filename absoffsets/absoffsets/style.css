@@ -1,0 +1,262 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #0d0d0f;
+  color: #f3f3f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 50% 35%, rgba(85, 85, 105, 0.10), transparent 48%),
+    #0d0d0f;
+}
+
+.page {
+  width: min(100% - 48px, 920px);
+  min-height: 100vh;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.site-header {
+  height: 82px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  border-bottom: 1px solid #202024;
+}
+
+.brand-mark {
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #44444c;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.brand-name {
+  font-size: 14px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.content {
+  width: min(100%, 620px);
+  margin: auto;
+  padding: 86px 0 110px;
+}
+
+.eyebrow {
+  margin: 0 0 17px;
+  color: #85858f;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.17em;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(38px, 7vw, 58px);
+  line-height: 1.05;
+  letter-spacing: -0.065em;
+  font-weight: 720;
+}
+
+.subtitle {
+  margin: 15px 0 38px;
+  color: #92929c;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.file-card {
+  padding: 19px;
+  border: 1px solid #29292f;
+  border-radius: 13px;
+  background: rgba(22, 22, 26, 0.88);
+  box-shadow: 0 18px 55px rgba(0, 0, 0, 0.16);
+  transition: border-color 180ms ease, transform 180ms ease, background 180ms ease;
+}
+
+.file-card:hover {
+  border-color: #41414b;
+  background: #17171c;
+  transform: translateY(-2px);
+}
+
+.file-info {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.file-icon {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #34343d;
+  border-radius: 9px;
+  background: #202026;
+  color: #b9b9c4;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.file-text {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.filename {
+  width: fit-content;
+  color: #f4f4f6;
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.filename:hover {
+  color: #b9c5ff;
+}
+
+.file-meta {
+  color: #858590;
+  font-size: 11px;
+}
+
+.file-status {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #8f9099;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.file-status span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #71c99a;
+  box-shadow: 0 0 10px rgba(113, 201, 154, 0.4);
+}
+
+.file-actions {
+  display: flex;
+  gap: 9px;
+  margin-top: 20px;
+  padding-top: 17px;
+  border-top: 1px solid #29292f;
+}
+
+.button {
+  min-height: 39px;
+  padding: 0 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 620;
+  text-decoration: none;
+  transition: background 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.button-secondary {
+  color: #dedee4;
+  border-color: #383840;
+  background: #202026;
+}
+
+.button-secondary:hover {
+  border-color: #555560;
+  background: #292930;
+}
+
+.button-primary {
+  color: #111115;
+  background: #eeeeF2;
+}
+
+.button-primary:hover {
+  background: #d4d4dc;
+}
+
+.raw-hint {
+  margin: 16px 2px 0;
+  color: #73737e;
+  font-size: 11px;
+}
+
+.raw-hint code {
+  color: #a5a5b0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.site-footer {
+  min-height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-top: 1px solid #202024;
+  color: #666671;
+  font-size: 9px;
+  letter-spacing: 0.09em;
+}
+
+@media (max-width: 520px) {
+  .page {
+    width: min(100% - 34px, 920px);
+  }
+
+  .content {
+    padding: 70px 0 90px;
+  }
+
+  .file-card {
+    padding: 15px;
+  }
+
+  .file-status {
+    display: none;
+  }
+
+  .site-footer {
+    font-size: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
